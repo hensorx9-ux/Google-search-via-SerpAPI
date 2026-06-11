@@ -1,0 +1,7 @@
+smolagents[litellm]
+Huggingface
+plotly
+geopandas
+shapely
+kaleido
+serpapi
